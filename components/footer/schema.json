@@ -1,0 +1,28 @@
+{
+  "name": "footer",
+  "title": "Footer",
+  "description": "Site footer with brand block and link columns.",
+  "category": "layout",
+  "fields": {
+    "brand":       { "type": "string", "required": false, "default": "" },
+    "tagline":     { "type": "text",   "required": false, "default": "" },
+    "copyright":   { "type": "string", "required": false, "default": "" },
+    "columns": {
+      "type": "array",
+      "required": false,
+      "default": [],
+      "max_items": 5,
+      "item_schema": {
+        "title": { "type": "string", "required": true },
+        "links": {
+          "type": "array",
+          "required": true,
+          "item_schema": {
+            "label": { "type": "string", "required": true },
+            "url":   { "type": "url",    "required": true }
+          }
+        }
+      }
+    }
+  }
+}

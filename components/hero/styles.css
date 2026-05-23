@@ -1,0 +1,10 @@
+.oxa-hero { background: var(--oxa-bg); }
+.oxa-hero__inner { max-width: 880px; }
+.oxa-hero--align-center .oxa-hero__inner { margin-inline: auto; text-align: center; }
+.oxa-hero--align-center .oxa-hero__ctas { justify-content: center; }
+
+.oxa-hero__title    { font-size: var(--oxa-fs-4xl); line-height: 1.05; margin: 0; }
+.oxa-hero__subtitle { font-size: var(--oxa-fs-lg); color: var(--oxa-muted); max-width: 60ch; }
+.oxa-hero--align-center .oxa-hero__subtitle { margin-inline: auto; }
+
+.oxa-hero__ctas { display: flex; flex-wrap: wrap; gap: var(--oxa-space-2); margin-top: var(--oxa-space-3); }

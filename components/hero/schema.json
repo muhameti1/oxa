@@ -1,0 +1,50 @@
+{
+  "name": "hero",
+  "title": "Hero",
+  "description": "Above-the-fold hero section with title, subtitle, and an optional pair of CTAs.",
+  "category": "marketing",
+  "fields": {
+    "eyebrow": {
+      "type": "string",
+      "description": "Short label rendered above the title.",
+      "required": false,
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "description": "Primary headline. Keep under 80 characters.",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text",
+      "description": "Supporting subhead. Keep under 200 characters.",
+      "required": false,
+      "default": ""
+    },
+    "primary_cta_text": {
+      "type": "string",
+      "required": false,
+      "default": ""
+    },
+    "primary_cta_link": {
+      "type": "url",
+      "required": false,
+      "default": "#"
+    },
+    "secondary_cta_text": {
+      "type": "string",
+      "required": false,
+      "default": ""
+    },
+    "secondary_cta_link": {
+      "type": "url",
+      "required": false,
+      "default": "#"
+    },
+    "align": {
+      "type": "enum",
+      "options": ["left", "center"],
+      "default": "center"
+    }
+  }
+}

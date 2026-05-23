@@ -1,0 +1,27 @@
+{
+  "name": "pricing",
+  "title": "Pricing Table",
+  "description": "Side-by-side pricing tiers with feature lists and a CTA per tier.",
+  "category": "marketing",
+  "fields": {
+    "heading": { "type": "string", "required": false, "default": "" },
+    "intro":   { "type": "text",   "required": false, "default": "" },
+    "currency": { "type": "string", "required": false, "default": "$" },
+    "period":   { "type": "string", "required": false, "default": "/month" },
+    "tiers": {
+      "type": "array",
+      "required": true,
+      "min_items": 1,
+      "max_items": 5,
+      "item_schema": {
+        "name":        { "type": "string",  "required": true },
+        "price":       { "type": "string",  "required": true, "description": "Number or 'Custom'." },
+        "tagline":     { "type": "text",    "required": false, "default": "" },
+        "features":    { "type": "array",   "required": true,  "item_schema": { "label": { "type": "string", "required": true } } },
+        "cta_text":    { "type": "string",  "required": true },
+        "cta_link":    { "type": "url",     "required": true },
+        "highlight":   { "type": "boolean", "required": false, "default": false }
+      }
+    }
+  }
+}

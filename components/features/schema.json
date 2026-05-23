@@ -1,0 +1,45 @@
+{
+  "name": "features",
+  "title": "Features Grid",
+  "description": "A grid of feature cards, each with an icon, title, and description.",
+  "category": "marketing",
+  "fields": {
+    "heading": {
+      "type": "string",
+      "required": false,
+      "default": ""
+    },
+    "intro": {
+      "type": "text",
+      "required": false,
+      "default": ""
+    },
+    "columns": {
+      "type": "enum",
+      "options": ["2", "3", "4"],
+      "default": "3"
+    },
+    "items": {
+      "type": "array",
+      "required": true,
+      "min_items": 2,
+      "max_items": 12,
+      "item_schema": {
+        "icon": {
+          "type": "string",
+          "description": "A single emoji or short SVG name.",
+          "required": false,
+          "default": ""
+        },
+        "title": {
+          "type": "string",
+          "required": true
+        },
+        "description": {
+          "type": "text",
+          "required": true
+        }
+      }
+    }
+  }
+}

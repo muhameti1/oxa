@@ -1,0 +1,19 @@
+.oxa-cta__inner { text-align: center; max-width: 720px; margin-inline: auto; }
+.oxa-cta__title { margin: 0; }
+.oxa-cta__subtitle { color: var(--oxa-muted); font-size: var(--oxa-fs-lg); max-width: 56ch; margin-inline: auto; }
+
+.oxa-cta--solid {
+  background: var(--oxa-primary);
+  color: var(--oxa-on-primary);
+}
+.oxa-cta--solid .oxa-cta__subtitle { color: color-mix(in srgb, var(--oxa-on-primary) 70%, transparent); }
+.oxa-cta--solid .oxa-btn {
+  background: var(--oxa-on-primary);
+  color: var(--oxa-primary);
+  border-color: var(--oxa-on-primary);
+}
+
+.oxa-cta--soft {
+  background: var(--oxa-surface);
+  border-block: 1px solid var(--oxa-border);
+}

@@ -1,0 +1,19 @@
+.oxa-footer {
+  background: var(--oxa-surface);
+  border-top: 1px solid var(--oxa-border);
+}
+
+.oxa-footer__grid {
+  display: grid;
+  gap: var(--oxa-space-4);
+  grid-template-columns: 1.4fr repeat(auto-fit, minmax(160px, 1fr));
+  margin-bottom: var(--oxa-space-5);
+}
+
+.oxa-footer__brand-name { font-size: var(--oxa-fs-lg); }
+.oxa-footer__tagline { color: var(--oxa-muted); max-width: 32ch; margin: 0; }
+
+.oxa-footer__col-title { margin: 0 0 var(--oxa-space-2) 0; font-size: var(--oxa-fs-sm); color: var(--oxa-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.oxa-footer__links { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+
+.oxa-footer__legal { padding-top: var(--oxa-space-4); border-top: 1px solid var(--oxa-border); color: var(--oxa-muted); }

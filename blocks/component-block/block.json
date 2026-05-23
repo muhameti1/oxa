@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "oxa/component",
+  "title": "Oxa Component",
+  "category": "oxa",
+  "description": "Generic block that renders any registered Oxa component from structured props.",
+  "version": "0.1.0",
+  "textdomain": "oxa",
+  "keywords": ["oxa", "ai", "component"],
+  "attributes": {
+    "component": { "type": "string", "default": "" },
+    "props":     { "type": "object", "default": {} }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "customClassName": false
+  }
+}

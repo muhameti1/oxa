@@ -1,0 +1,16 @@
+.oxa-features__header { text-align: center; margin-inline: auto; }
+.oxa-features__heading { margin: 0; }
+.oxa-features__intro { color: var(--oxa-muted); font-size: var(--oxa-fs-lg); }
+
+.oxa-features__icon {
+  font-size: 1.5rem;
+  width: 2.5rem; height: 2.5rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: var(--oxa-radius);
+  background: var(--oxa-bg);
+  border: 1px solid var(--oxa-border);
+  margin-bottom: var(--oxa-space-2);
+}
+
+.oxa-features__title { margin: 0 0 var(--oxa-space-1) 0; font-size: var(--oxa-fs-lg); }
+.oxa-features__desc  { margin: 0; color: var(--oxa-muted); }

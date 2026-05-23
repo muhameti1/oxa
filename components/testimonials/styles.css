@@ -1,0 +1,18 @@
+.oxa-testimonials__header { text-align: center; margin-inline: auto; }
+.oxa-testimonials__heading { margin: 0; }
+.oxa-testimonials__intro { color: var(--oxa-muted); font-size: var(--oxa-fs-lg); }
+
+.oxa-testimonial { display: flex; flex-direction: column; gap: var(--oxa-space-3); }
+.oxa-testimonial__quote {
+  margin: 0;
+  font-size: var(--oxa-fs-md);
+  line-height: 1.6;
+  quotes: "“" "”";
+}
+.oxa-testimonial__quote::before { content: open-quote; margin-right: 0.15em; }
+.oxa-testimonial__quote::after  { content: close-quote; margin-left: 0.15em; }
+
+.oxa-testimonial__author { display: flex; align-items: center; gap: 0.6rem; margin: 0; }
+.oxa-testimonial__avatar { width: 40px; height: 40px; border-radius: 9999px; object-fit: cover; }
+.oxa-testimonial__meta { display: flex; flex-direction: column; line-height: 1.2; }
+.oxa-testimonial__role { color: var(--oxa-muted); font-size: var(--oxa-fs-sm); }

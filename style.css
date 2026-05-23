@@ -1,0 +1,24 @@
+/*
+Theme Name: Oxa
+Theme URI: https://github.com/oxa/oxa-theme
+Author: Oxa Contributors
+Author URI: https://github.com/oxa
+Description: An AI-native WordPress starter theme. Minimal rendering engine for schema-driven, component-based websites generated and managed by AI systems. Pair with the Oxa AI plugin for OpenAI / Claude page generation.
+Version: 0.1.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.3
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: oxa
+Tags: ai, full-site-editing, blocks, minimal, developer
+*/
+
+/*
+ * Theme stylesheet is intentionally minimal.
+ * Real styling lives in:
+ *   - theme.json                (design tokens, FSE)
+ *   - assets/css/tokens.css     (CSS custom properties)
+ *   - assets/css/main.css       (base layout + utilities)
+ *   - components/<name>/styles.css (scoped per component)
+ */

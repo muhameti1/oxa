@@ -1,0 +1,37 @@
+.oxa-pricing__header { text-align: center; margin-inline: auto; }
+.oxa-pricing__heading { margin: 0; }
+.oxa-pricing__intro { color: var(--oxa-muted); font-size: var(--oxa-fs-lg); }
+
+.oxa-pricing__tier {
+  display: flex; flex-direction: column;
+  gap: var(--oxa-space-3);
+}
+.oxa-pricing__tier--highlight {
+  background: var(--oxa-bg);
+  border-color: var(--oxa-primary);
+  box-shadow: 0 4px 24px -8px rgba(0,0,0,0.18);
+  position: relative;
+}
+.oxa-pricing__tier--highlight::before {
+  content: "Popular";
+  position: absolute; top: -10px; right: var(--oxa-space-3);
+  background: var(--oxa-primary); color: var(--oxa-on-primary);
+  padding: 0.15rem 0.5rem; font-size: var(--oxa-fs-xs); border-radius: 9999px;
+  letter-spacing: 0.04em;
+}
+
+.oxa-pricing__tier-head { display: grid; gap: 0.25rem; }
+.oxa-pricing__tier-name { margin: 0; font-size: var(--oxa-fs-lg); }
+.oxa-pricing__tier-tagline { margin: 0; color: var(--oxa-muted); font-size: var(--oxa-fs-sm); }
+
+.oxa-pricing__price { display: flex; align-items: baseline; gap: 0.15rem; }
+.oxa-pricing__currency { font-size: var(--oxa-fs-lg); color: var(--oxa-muted); }
+.oxa-pricing__amount   { font-size: var(--oxa-fs-3xl); font-weight: 600; letter-spacing: -0.02em; }
+.oxa-pricing__period   { color: var(--oxa-muted); margin-left: 0.25rem; }
+
+.oxa-pricing__features { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.oxa-pricing__features li { position: relative; padding-left: 1.25rem; color: var(--oxa-text); }
+.oxa-pricing__features li::before {
+  content: "✓";
+  position: absolute; left: 0; color: var(--oxa-accent); font-weight: 700;
+}

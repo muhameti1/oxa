@@ -1,0 +1,13 @@
+{
+  "name": "cta",
+  "title": "Call to Action",
+  "description": "Mid-page or closing conversion section with a strong button.",
+  "category": "marketing",
+  "fields": {
+    "title":    { "type": "string", "required": true },
+    "subtitle": { "type": "text",   "required": false, "default": "" },
+    "cta_text": { "type": "string", "required": true },
+    "cta_link": { "type": "url",    "required": true },
+    "variant":  { "type": "enum", "options": ["solid", "soft"], "default": "solid" }
+  }
+}
